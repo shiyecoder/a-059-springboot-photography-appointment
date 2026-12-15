@@ -80,6 +80,12 @@
 
 请求自上而下穿过各层，返回值再自下而上封装。跨域、登录态校验等横切逻辑放在拦截器 / 中间件中统一处理，避免在每个接口里重复编写。
 
+## 界面截图
+
+[![演示视频 00:09](https://raw.githubusercontent.com/shiyecoder/project-showcase/6d930672c55237ec0a916b5a9e23ee1d4687b75d/assets/project-details/a-059/01.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/6d930672c55237ec0a916b5a9e23ee1d4687b75d/assets/project-details/a-059/01.jpg)
+
+图片来自演示视频截帧。
+
 ### 演示视频
 
 原项目包含演示视频。联系时发送「领取项目 A-059」，可一并询问对应视频。
